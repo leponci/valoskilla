@@ -1,0 +1,9 @@
+name: ValoSkills
+version: 1.0
+main: valo.ValoSkills
+api-version: '1.21'
+description: Valorant skilleri
+commands:
+  agent:
+    description: Ajan sec (jett, sage, phoenix, sova)
+    usage: /agent <jett|sage|phoenix|sova>
